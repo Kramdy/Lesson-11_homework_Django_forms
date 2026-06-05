@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e2b24"/>
+      <stop offset="100%" stop-color="#7c6851"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <text x="70" y="820" fill="#fff7e9" font-size="98" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Thunderbolts*</text>
+  <text x="72" y="910" fill="#f3dec0" font-size="42" font-family="Segoe UI, Arial, sans-serif">2025 • USA</text>
+</svg>

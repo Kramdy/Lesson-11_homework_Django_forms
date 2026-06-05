@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Cinema Catalog{% endblock title %}</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <div class="page-bg page-bg-left"></div>
+    <div class="page-bg page-bg-right"></div>
+    <header class="site-header">
+        <a class="brand" href="{% url 'homePage' %}">Cinema.id</a>
+        <nav class="site-nav">
+            <a href="{% url 'homePage' %}">Головна</a>
+            <a class="nav-accent" href="{% url 'addFilmPage' %}">Додати фільм</a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        {% block content %}{% endblock content %}
+    </main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#244a7c"/>
+      <stop offset="100%" stop-color="#78b6df"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <text x="80" y="840" fill="#fff9f3" font-size="94" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Lilo &amp; Stitch</text>
+  <text x="82" y="935" fill="#e0f2ff" font-size="42" font-family="Segoe UI, Arial, sans-serif">2025 • USA</text>
+</svg>

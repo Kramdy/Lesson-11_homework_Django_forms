@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}{{ film.title }}{% endblock title %}
+
+{% block content %}
+<section class="detail-layout">
+    <div class="detail-poster-box">
+        <img class="detail-poster" src="{{ film.poster.url }}" alt="{{ film.title }}">
+    </div>
+
+    <article class="detail-card">
+        <p class="eyebrow">Film details</p>
+        <h1>{{ film.title }}</h1>
+        <div class="detail-meta">
+            <span>Дата виходу: {{ film.release_date|date:"d.m.Y" }}</span>
+            <span>Країна: {{ film.country }}</span>
+        </div>
+        <p class="detail-description">{{ film.description }}</p>
+        <a class="hero-button" href="{% url 'homePage' %}">Назад до каталогу</a>
+    </article>
+</section>
+{% endblock content %}

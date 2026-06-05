@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block title %}Фільми{% endblock title %}
+
+{% block content %}
+<section class="hero-banner">
+    <div class="hero-topline">
+        <div>
+            <p class="eyebrow">Movie selection</p>
+            <h1>Сайт про фільми</h1>
+            <p class="hero-copy">
+                Актуальні релізи, аніме-класика та улюблені історії Хаяо Міядзакі в одному каталозі.
+            </p>
+        </div>
+        <a class="hero-button" href="{% url 'addFilmPage' %}">+ Додати свій фільм</a>
+    </div>
+
+    <div class="featured-strip">
+        {% for film in films|slice:":2" %}
+            <a class="featured-card" href="{% url 'filmDetailPage' film.slug %}" style="background-image: linear-gradient(135deg, rgba(16, 26, 44, 0.86), rgba(57, 86, 128, 0.38)), url('{{ film.poster.url }}');">
+                <div class="featured-meta">
+                    <span class="featured-tag">{{ film.country }}</span>
+                    <h2>{{ film.title }}</h2>
+                    <p>{{ film.release_date|date:"d.m.Y" }}</p>
+                </div>
+            </a>
+        {% endfor %}
+    </div>
+
+    <div class="genre-pills">
+        <span>Трендові</span>
+        <span>Аніме</span>
+        <span>Пригоди</span>
+        <span>Фентезі</span>
+        <span>Драма</span>
+        <span>Класика</span>
+    </div>
+</section>
+
+<section class="section-head">
+    <div>
+        <p class="eyebrow">Trending now</p>
+        <h2>Популярне зараз</h2>
+    </div>
+</section>
+
+<section class="films-grid">
+    {% for film in films %}
+        <a class="film-card" href="{% url 'filmDetailPage' film.slug %}">
+            <div class="film-poster-wrap">
+                <img class="film-poster" src="{{ film.poster.url }}" alt="{{ film.title }}">
+            </div>
+            <div class="film-card-body">
+                <h2>{{ film.title }}</h2>
+                <p>{{ film.release_date|date:"d.m.Y" }}</p>
+                <span>{{ film.country }}</span>
+            </div>
+        </a>
+    {% empty %}
+        <p class="empty-state">У каталозі ще немає фільмів.</p>
+    {% endfor %}
+</section>
+{% endblock content %}

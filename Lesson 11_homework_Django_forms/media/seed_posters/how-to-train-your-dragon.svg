@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2f2b"/>
+      <stop offset="100%" stop-color="#6b9d7e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <text x="78" y="760" fill="#f5fff5" font-size="82" font-family="Segoe UI, Arial, sans-serif" font-weight="700">How to Train</text>
+  <text x="78" y="850" fill="#f5fff5" font-size="82" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Your Dragon</text>
+  <text x="80" y="935" fill="#d5f1dc" font-size="42" font-family="Segoe UI, Arial, sans-serif">2025 • USA</text>
+</svg>
